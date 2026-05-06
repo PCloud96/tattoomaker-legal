@@ -3,65 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy — Tattoo Maker</title>
+    <title>Privacy Policy, Tattoo Maker</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; color: #F5F5F7; background: #0A0A0C; line-height: 1.6; }
-        h1 { font-size: 26px; color: #FFFFFF; }
-        h2 { font-size: 18px; margin-top: 28px; color: #FF3B7F; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px 60px 20px; color: #F5F5F7; background: #0A0A0C; line-height: 1.6; }
+        h1 { font-size: 26px; color: #FFFFFF; margin-bottom: 4px; }
+        h2 { font-size: 18px; margin-top: 32px; color: #FF3B7F; }
+        h3 { font-size: 15px; margin-top: 20px; color: #FFFFFF; }
         a { color: #FF3B7F; }
         .date { color: #6B7280; font-size: 14px; }
+        .lead { color: #C0C0C7; font-size: 15px; }
         ul { padding-left: 20px; }
         li { margin-bottom: 6px; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+        th, td { border: 1px solid #2A2A30; padding: 8px 10px; text-align: left; vertical-align: top; }
+        th { background: #14141A; color: #FF3B7F; font-weight: 600; }
+        td { color: #C0C0C7; }
+        .notice { border: 1px solid #FF3B7F; background: #1A0A12; padding: 14px 16px; border-radius: 8px; margin: 16px 0; }
+        .footer-note { color: #6B7280; font-size: 12px; margin-top: 48px; border-top: 1px solid #1F1F25; padding-top: 16px; }
+        code { background: #14141A; padding: 1px 5px; border-radius: 3px; color: #F5F5F7; font-size: 13px; }
     </style>
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: April 24, 2026</p>
+    <p class="date">Last updated: 2026-05-06. Effective: 2026-06-05.</p>
+    <p class="lead">Cloud Motion Lab LLC ("we", "our", or "us") operates the Tattoo Maker mobile application. This Privacy Policy explains what we collect, why, who we share it with, how long we keep it, and the rights you have. We try to keep this readable. If a section is unclear, write to <a href="mailto:dev@slyapp.co">dev@slyapp.co</a>.</p>
 
-    <h2>Introduction</h2>
-    <p>Cloud Motion Lab ("we", "our", or "us") operates the Tattoo Maker mobile application. This Privacy Policy explains how we handle your information. Short version: we don't collect personal data, we don't have accounts, we don't track you across apps, and we don't sell anything to anyone.</p>
+    <h2>Notice at Collection (California)</h2>
+    <p>We collect the following categories of personal information when you use Tattoo Maker: identifiers (Apple-issued anonymous user IDs), commercial information (purchase history within the app), internet or other electronic network activity (in-app usage signals), and any inputs you voluntarily provide to in-app features (text prompts, style selections). We use this information to deliver the app, process purchases through Apple, prevent fraud and abuse, and improve features. Retention is described in the Retention section below. <strong>We do not sell your personal information and we do not share it for cross-context behavioral advertising.</strong> A summary of your California privacy rights and the link to exercise them appear in the State Privacy Rights section below.</p>
 
-    <h2>Information We Collect</h2>
-    <p><strong>Anonymous Usage Analytics:</strong> We use TelemetryDeck to collect fully anonymous usage signals — when generations start and complete, when paywalls appear, which features get used. This data is aggregated and does not identify you. TelemetryDeck does not use cookies, IDFAs, or any persistent identifier tied to your identity.</p>
-    <p><strong>No Personal Data:</strong> Tattoo Maker does not ask for your name, email, phone number, location, contacts, or any other personal information. There are no user accounts.</p>
-
-    <h2>AI Generation &amp; Replicate</h2>
-    <p>When you tap Generate, your text prompt and the selected style are sent to Replicate (replicate.com), our AI inference provider, to produce the image. Generated images are returned to your device and stored locally on your device.</p>
-    <p>Replicate retains your prompt text, the generated image URL, and prediction metadata (timestamp, model used, processing duration) on their infrastructure for up to 24 hours for service quality and abuse-prevention purposes. Generated images are served from Replicate's CDN for approximately one hour after creation, after which the URLs typically expire. We operate the Replicate account used to process generations and may review aggregate prediction history for fraud, abuse, and quality monitoring; however, we do not associate prompts or generated images with any user identifier, account, device fingerprint, or other personally-identifying information. Replicate's full data handling is governed by their <a href="https://replicate.com/privacy">Privacy Policy</a>.</p>
-    <p><strong>Do not enter personal information into prompts</strong> (real names, addresses, phone numbers, identifying details), since prompts are transmitted to and temporarily retained by Replicate.</p>
-
-    <h2>Camera Access (AR Preview)</h2>
-    <p>The Try On tab uses your device's camera to preview tattoos on your skin in real time. Camera frames are processed entirely on your device using Apple's Vision framework for body-pose detection. We do not record, upload, or store camera content. The camera is only active while you are on the AR preview screen. You can revoke camera permission at any time in iOS Settings.</p>
-
-    <h2>Photos Library Access</h2>
-    <p>When you tap "Save" on a generated tattoo, Tattoo Maker requests permission to ADD that image to your device's Photos library. We only ADD images. We do not read, scan, or access any existing photos in your library. You can revoke this permission at any time in iOS Settings.</p>
-
-    <h2>Subscription &amp; Payment Data</h2>
-    <p>All purchases are processed by Apple via the App Store. We never see your credit card, payment information, or billing address. We only receive an anonymous receipt confirming an active subscription, which the app uses to unlock paid features. Apple's <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a> governs payment data.</p>
-
-    <h2>Data Storage</h2>
-    <p>Tattoo Maker stores your generation history (prompts, generated image references, timestamps) locally on your device using Apple's SwiftData framework. App settings (onboarding state, dismissed hints, free-tier counter) are stored locally using UserDefaults. None of this data is synced to remote servers. Deleting the app removes all this data.</p>
-
-    <h2>Third-Party Services</h2>
+    <h2>What We Collect</h2>
+    <p>Tattoo Maker is built to collect as little as possible. There are no user accounts, no logins, and no profile pages.</p>
     <ul>
-        <li><strong>TelemetryDeck:</strong> Anonymous usage analytics. <a href="https://telemetrydeck.com/privacy">Privacy Policy</a></li>
-        <li><strong>Replicate:</strong> AI image generation backend. <a href="https://replicate.com/privacy">Privacy Policy</a></li>
-        <li><strong>Apple App Store:</strong> App distribution, subscriptions, and payment processing. <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a></li>
+        <li><strong>Anonymous usage analytics</strong> via TelemetryDeck. Examples: when a generation starts, when a paywall appears, when AR Try-On is used. No IP address, no IDFA, no advertising identifier, no persistent identifier tied to you.</li>
+        <li><strong>Subscription state</strong> via RevenueCat. We receive an anonymous identifier from Apple that tells the app whether your subscription is active. We never receive your credit card, billing address, Apple ID, or email.</li>
+        <li><strong>Local-only data</strong> stored on your device: your generation history (prompts, generated image references, timestamps) using Apple's SwiftData framework, and app settings (onboarding state, dismissed hints, free-tier counter) using UserDefaults. None of this is synced to a server we operate. Deleting the app deletes this data.</li>
+        <li><strong>Permissions you grant</strong>: Camera (for AR Try-On preview only), Photos Add-Only (to save a generated tattoo when you tap Save). Each permission is described in its own section below.</li>
     </ul>
 
-    <h2>Children's Privacy</h2>
-    <p>Tattoo Maker is rated 17+ and is not intended for use by anyone under 17. We do not knowingly collect personal information from anyone, regardless of age.</p>
+    <h2>AI Generation, Inputs, and Subprocessors</h2>
+    <p>Tattoo Maker uses third-party AI services to generate tattoo designs from text prompts and style selections you provide. When you tap Generate, we transmit the prompt you typed and the style you selected to Replicate (replicate.com), our AI inference provider. Replicate runs the model and returns the generated image to your device.</p>
+    <table>
+        <thead><tr><th>AI subprocessor</th><th>What we send</th><th>Where</th><th>Retention by provider</th></tr></thead>
+        <tbody>
+            <tr>
+                <td>Replicate</td>
+                <td>Your text prompt, your selected style</td>
+                <td>United States</td>
+                <td>Up to 24 hours for service-quality and abuse-prevention purposes; generated image URLs typically expire within approximately one hour</td>
+            </tr>
+        </tbody>
+    </table>
+    <p><strong>Do not enter personal information into prompts</strong>, including real names, addresses, phone numbers, financial information, government identifiers, health details, or content that identifies a specific real person, since prompts are transmitted to and temporarily retained by Replicate.</p>
+    <p>We operate the Replicate account used to process generations and may review aggregate prediction history for fraud, abuse, and quality monitoring. We do not associate prompts or generated outputs with any user identifier, account, device fingerprint, or other personally identifying information. Replicate's full data handling is governed by their <a href="https://replicate.com/privacy">Privacy Policy</a>.</p>
+    <p>AI-generated content is produced by third-party AI services and is provided "as is." Outputs may be inaccurate, offensive, biased, or fictional and do not represent facts about real people, products, or events. AI output is not professional advice (medical, legal, financial, or otherwise). You are responsible for any input you provide and any use you make of the output. We may refuse or remove generations that violate our policies.</p>
 
-    <h2>AI Content Notice</h2>
-    <p>All tattoo designs in the app are AI-generated artistic interpretations. They are intended as references for visualizing potential tattoos, not as final, professionally vetted artwork. You are responsible for reviewing generated content before sharing or using it. We do not guarantee the originality, copyright status, or appropriateness of any generated image.</p>
+    <h2>Biometric Notice</h2>
+    <p>Tattoo Maker uses your device's camera in the AR Try-On feature to preview generated tattoos on your skin in real time. The feature performs <strong>on-device</strong> skin detection and body-pose detection using Apple's Vision and Core ML frameworks. We do not record, upload, retain, or transmit camera frames, audio, voiceprints, faceprints, fingerprints, gait, or any other biometric identifier. We do not use this signal for identification, authentication, or matching against any database. The camera is only active while you are on the AR Try-On screen. Under the federal COPPA Rule effective June 2025, biometric identifiers are treated as personal information when collected from children under 13. We do not knowingly collect such data from any user, of any age. You can revoke camera permission at any time in iOS Settings.</p>
 
-    <h2>Your Rights</h2>
-    <p>Since we don't collect personal data, there's nothing to delete or export. Uninstalling the app removes all local data instantly. For aggregate TelemetryDeck signals, you can request deletion by emailing us at <a href="mailto:dev@slyapp.co">dev@slyapp.co</a>.</p>
+    <h2>Why We Process Each Category, with Lawful Basis (EU and UK)</h2>
+    <table>
+        <thead><tr><th>Category</th><th>Purpose</th><th>Lawful basis (GDPR Art. 6)</th></tr></thead>
+        <tbody>
+            <tr><td>Anonymous usage analytics</td><td>Operate and improve the app</td><td>Legitimate interest, Art. 6(1)(f)</td></tr>
+            <tr><td>Subscription state</td><td>Deliver paid features you bought</td><td>Performance of contract, Art. 6(1)(b)</td></tr>
+            <tr><td>AI generation inputs</td><td>Provide the feature you requested</td><td>Performance of contract, Art. 6(1)(b)</td></tr>
+            <tr><td>Permission-gated sensors (camera, photos)</td><td>Run the requested feature on-device</td><td>Consent, Art. 6(1)(a), via iOS permission prompt</td></tr>
+            <tr><td>Fraud, abuse, and security monitoring</td><td>Protect users and the service</td><td>Legitimate interest, Art. 6(1)(f); legal obligation, Art. 6(1)(c)</td></tr>
+        </tbody>
+    </table>
 
-    <h2>Changes</h2>
-    <p>We may update this Privacy Policy from time to time. Material changes will be posted on this page with an updated date.</p>
+    <h2>Subprocessors and International Transfers</h2>
+    <p>The third-party services that process data on our behalf are listed below. Where data crosses borders, the legal basis for the transfer is identified in the table.</p>
+    <table>
+        <thead><tr><th>Subprocessor</th><th>Purpose</th><th>Region</th><th>Transfer mechanism (EU and UK)</th></tr></thead>
+        <tbody>
+            <tr><td>TelemetryDeck</td><td>Anonymous usage analytics</td><td>European Union (Germany)</td><td>Adequacy, no transfer needed for EU and UK; GDPR direct application</td></tr>
+            <tr><td>RevenueCat</td><td>Subscription state management, anonymized user IDs only</td><td>United States</td><td>EU-US Data Privacy Framework, with 2021 SCCs as backstop</td></tr>
+            <tr><td>Replicate</td><td>AI image generation; prompt and output retention up to 24 hours</td><td>United States</td><td>2021 Standard Contractual Clauses, plus UK International Data Transfer Addendum where applicable</td></tr>
+            <tr><td>Apple App Store, StoreKit, iCloud</td><td>App distribution, subscription processing, anonymous receipt</td><td>Global, governed by Apple</td><td>Apple's own Data Privacy Framework certification and SCCs, see Apple Privacy Policy</td></tr>
+        </tbody>
+    </table>
+    <p>For transfers from the EU, UK, or Switzerland to the United States, we rely first on the EU-US Data Privacy Framework where the recipient is certified, and on the 2021 Standard Contractual Clauses (with the UK International Data Transfer Addendum where applicable) as a backstop. We monitor regulatory changes to the Data Privacy Framework and are prepared to switch to SCCs as the primary mechanism if the Framework is invalidated.</p>
 
-    <h2>Contact</h2>
-    <p>Questions? Email us at <a href="mailto:dev@slyapp.co">dev@slyapp.co</a>.</p>
+    <h2>Retention</h2>
+    <ul>
+        <li><strong>On-device data</strong>: kept until you delete it in the app, or until you delete the app.</li>
+        <li><strong>Anonymous analytics</strong>: aggregated and retained by TelemetryDeck for up to 24 months in a form not linked to you.</li>
+        <li><strong>Subscription state</strong>: retained by RevenueCat for the life of the anonymous identifier plus a reasonable archival period.</li>
+        <li><strong>AI inputs and outputs</strong>: retained by Replicate for up to 24 hours; we do not retain a copy.</li>
+        <li><strong>Logs for fraud and abuse</strong>: up to 12 months.</li>
+    </ul>
+
+    <h2>Sale, Sharing, and Global Privacy Control</h2>
+    <p>We do not sell personal information for money or other valuable consideration, and we do not share personal information for cross-context behavioral advertising, as those terms are defined under the California Consumer Privacy Act as amended. We honor the Global Privacy Control browser signal where it reaches us. Because Tattoo Maker runs on iOS and does not use a website signup, the practical effect is that no opt-out signal is needed to stop a sale or share that we are not doing.</p>
+
+    <h2>State Privacy Rights, Summary</h2>
+    <p>If you live in a U.S. state with a comprehensive consumer privacy law, you have the rights below. The current list of states is California, Colorado, Connecticut, Delaware, Florida, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia. Washington residents also have rights under the My Health My Data Act, which does not apply to Tattoo Maker because we do not collect consumer health data.</p>
+    <ul>
+        <li><strong>Right to know</strong> what we have about you.</li>
+        <li><strong>Right to delete</strong> personal information we hold.</li>
+        <li><strong>Right to correct</strong> inaccurate information.</li>
+        <li><strong>Right to portability</strong>, that is, a copy in a portable format.</li>
+        <li><strong>Right to opt out</strong> of sale, sharing for cross-context behavioral advertising, and targeted advertising.</li>
+        <li><strong>Right to limit</strong> the use of sensitive personal information.</li>
+        <li><strong>Right to non-discrimination</strong> for exercising these rights.</li>
+        <li><strong>Right to appeal</strong> a denial.</li>
+    </ul>
+    <p>To exercise any right, email <a href="mailto:dev@slyapp.co">dev@slyapp.co</a> with the words "Privacy Request" in the subject line and tell us which app and what you want. We respond within 45 days, with one 45-day extension where reasonably needed. If we deny a request, you may appeal by replying to the same thread within 60 days. We will respond to the appeal within 45 days. If you are not satisfied, California residents may contact the California Privacy Protection Agency, and other state residents may contact their state Attorney General. Texas, Maryland, Oregon, and other state laws apply regardless of any revenue threshold; we treat all U.S. residents the same.</p>
+
+    <h2>Rights Under GDPR and UK GDPR</h2>
+    <p>If you are in the European Economic Area, the United Kingdom, or Switzerland, you have the rights of access, rectification, erasure, restriction of processing, portability, objection, and not to be subject to a decision based solely on automated processing that has legal or similarly significant effects. We do not engage in such automated decision-making. To exercise a right, email <a href="mailto:dev@slyapp.co">dev@slyapp.co</a>. You may also lodge a complaint with your local supervisory authority. The lead authority for users in the EU is the data protection authority of the country where you are habitually resident. UK users may complain to the Information Commissioner's Office. We will respond within one month of receipt and may extend by two further months for complex requests, with notice.</p>
+
+    <h2>Children's Privacy and COPPA 2026</h2>
+    <p>Tattoo Maker is rated 17+ and is not directed to children under 13. Under the Children's Online Privacy Protection Act Final Rule amendments, biometric identifiers including fingerprints, faceprints, voiceprints, retina or iris patterns, gait, and DNA are personal information when collected from a child under 13. We do not knowingly collect any personal information, biometric or otherwise, from a child under 13. If we learn that we have, we will delete it within 30 days. If you believe a child has provided us with personal information, contact <a href="mailto:dev@slyapp.co">dev@slyapp.co</a> and we will delete it promptly. For users between 13 and 16 in jurisdictions that require parental consent for personal-data processing, we rely on the Apple platform's Declared Age Range signal where it is available.</p>
+
+    <h2>Camera and Photos Access</h2>
+    <p>The AR Try-On tab uses your device's camera to preview tattoos on your skin in real time. Camera frames are processed entirely on your device using Apple's Vision framework for body-pose detection. We do not record, upload, or store camera content. The camera is only active while you are on the AR preview screen. You can revoke camera permission at any time in iOS Settings.</p>
+    <p>When you tap Save on a generated tattoo, Tattoo Maker requests Photos Add-Only permission to add that image to your device's Photos library. We only ADD images. We do not read, scan, or access any existing photos in your library. You can revoke this permission at any time in iOS Settings.</p>
+
+    <h2>Subscription and Payment Data</h2>
+    <p>All purchases in Tattoo Maker are processed by Apple under Apple's Media Services Terms. We never see your credit card number, billing address, or Apple ID. We receive an anonymous receipt confirming an active subscription, which the app uses to unlock paid features. Payment data is governed by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+
+    <h2>Security and Breach Notification</h2>
+    <p>We use commercially reasonable administrative, technical, and physical safeguards to protect personal information. No system is perfectly secure. If we determine that a personal-data breach affecting your information has occurred, we will notify you and applicable regulators in accordance with applicable law. For users in the EU and UK, our notification window is 72 hours after we become aware, in line with GDPR Article 33. For U.S. users, we follow the notification rules of your state.</p>
+
+    <h2>Data Storage</h2>
+    <p>Data on your device is stored using standard Apple frameworks (UserDefaults, SwiftData, Keychain). Data we send to subprocessors is stored on their infrastructure; the location and retention are listed in the Subprocessors table. We do not operate our own user-data servers for Tattoo Maker.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy. For material changes, including expansion of categories collected, new subprocessors that change data flow, new regions, or changes to dispute-resolution rules referenced here, we will give at least 30 days' advance notice through an in-app banner and, where available, the email address associated with your Apple ID, and will update the effective date at the top of this page. Minor changes such as typographical or formatting fixes may be made without separate notice. Continued use of the app on or after the effective date of an updated version constitutes acceptance.</p>
+
+    <h2>Contact, EU and UK Representative</h2>
+    <p>For privacy questions, complaints, or rights requests: <a href="mailto:dev@slyapp.co">dev@slyapp.co</a>. Our registered postal address is Cloud Motion Lab LLC, 30 N Gould St Ste R, Sheridan, Wyoming 82801, United States. We currently process EU and UK personal data at a scale below the threshold that requires a designated GDPR Article 27 or UK GDPR representative. If your processing is in scope of those requirements, the same contact email is the route to a response. We will appoint and publish a representative if and when our processing reaches that threshold.</p>
+
+    <p class="footer-note">These terms reflect our policies as of 2026-05-06. They are not legal advice; if you are an attorney representing a user, please email <a href="mailto:dev@slyapp.co">dev@slyapp.co</a> for clarification.</p>
 </body>
 </html>
